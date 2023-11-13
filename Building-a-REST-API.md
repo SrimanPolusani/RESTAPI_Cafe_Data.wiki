@@ -6,7 +6,6 @@ This REST API is a handy tool for accessing information about cafes and their ra
 # Tool Used
 * Frameworks & Modules: Flask, Flask-SQLAlchemy, Random
 * Hosting Platform: Postman
-* Frontend: HTML
 * Database: SQLite
 * Backend: Python 3
 
