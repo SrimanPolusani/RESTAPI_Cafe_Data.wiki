@@ -1,5 +1,7 @@
 # Description
-This is a REST API which provides data on various cafes and there ratings in json format. User of the API can use GET request for a randow cafe, full list of the cafes and cafes at your location. Post request is  
+* REST APIs, or Representational State Transfer Application Programming Interfaces, follow a standardized architecture, using HTTP methods to perform various operations on resources, promoting simplicity and efficiency in data interactions.
+* This REST API is a handy tool for accessing information about cafes and their ratings in JSON format. 
+* Clients can use GET requests to receive data and POST requests to add new cafes to the database. Additionally, a PATCH request is available for making partial updates and a DEL request for deleting specific data in the API database. To enhance security, accessing DEL request requiring API key.""
 
 # Tool Used
 * Frameworks & Modules: Flask, Flask-SQLAlchemy, Random
