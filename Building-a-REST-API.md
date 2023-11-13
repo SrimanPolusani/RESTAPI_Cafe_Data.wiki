@@ -1,5 +1,5 @@
 # Description
-This is a REST API which provides data on various cafes and there ratings in json format. The documentation is provided below
+This is a REST API which provides data on various cafes and there ratings in json format. User of the API can use GET request for a randow cafe, full list of the cafes and cafes at your location. Post request is  
 
 # Tool Used
 * Frameworks & Modules: Flask, Flask-SQLAlchemy, Random
